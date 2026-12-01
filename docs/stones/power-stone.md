@@ -10,8 +10,6 @@ import SkillTree from '@site/src/components/SkillTree';
 
 ![Power Stone](/img/stones/power_stone.png)
 
-The Power Stone makes you much stronger and it can fire energy. Holding it without the gauntlet slowly burns you up.
-
 ## Power Level
 
 Everything the Power Stone does depends on your **Power Level**, from 0 to 11. It shows up as a purple energy bar in your ability GUI. Turn on **Damage Control** and scroll to change it. Each level **doubles your attack damage**.
