@@ -5,7 +5,7 @@ import {themes as prismThemes} from 'prism-react-renderer';
 const config = {
   title: "Pugmeowla's Wiki",
   tagline: "The wiki for Pugmeowla's Infinity Stone Core",
-  favicon: 'img/logo.png',
+  favicon: 'img/favicon.png',
 
   future: {
     v4: true,
