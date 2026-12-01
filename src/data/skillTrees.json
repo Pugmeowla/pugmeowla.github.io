@@ -1,0 +1,395 @@
+{
+  "power": {
+    "name": "Power Stone",
+    "width": 376,
+    "height": 196,
+    "window": "/img/tree/power/window.png",
+    "frame": "/img/tree/power/frame.png",
+    "nodeSize": 26,
+    "nodes": [
+      {
+        "id": "size_toggle",
+        "x": 135.0,
+        "y": 59.0,
+        "title": "Damage Control",
+        "description": "Switch it on to control the Power Stone: scroll up or down to change the Power Level (0 to 11). Each level doubles your attack damage. Switch it off to scroll your hotbar normally.",
+        "icon": "/img/tree/power/size_toggle.png",
+        "smooth": false
+      },
+      {
+        "id": "power_blast",
+        "x": 180.0,
+        "y": 59.0,
+        "title": "Power Blast",
+        "description": "Hold the key to fire a purple energy beam from the gauntlet. Its damage doubles with every Power Level, like your punches. With all six stones and Power Level 11, it turns into a rainbow beam.",
+        "icon": "/img/tree/power/power_blast.png",
+        "smooth": false
+      },
+      {
+        "id": "rocket_burst",
+        "x": 225.0,
+        "y": 59.0,
+        "title": "Rocket Burst",
+        "description": "Press to launch Power Stone rockets that drift up and wander erratically, exploding when they hit something or after a few seconds. One rocket per Power Level, starting at one at level 0. Recharges in 5 seconds.",
+        "icon": "/img/tree/power/rocket_burst.png",
+        "smooth": false
+      },
+      {
+        "id": "knockback_resistance",
+        "x": 135.0,
+        "y": 119.0,
+        "title": "Knockback Resistance",
+        "description": "Click to switch on or off. Nothing can knock you back.",
+        "icon": "/img/tree/power/knockback_resistance.png",
+        "smooth": false
+      }
+    ]
+  },
+  "space": {
+    "name": "Space Stone",
+    "width": 408,
+    "height": 219,
+    "window": "/img/tree/space/window.png",
+    "frame": "/img/tree/space/frame.png",
+    "nodeSize": 26,
+    "nodes": [
+      {
+        "id": "force_field",
+        "x": 101.0,
+        "y": 64.0,
+        "title": "Force Field",
+        "description": "Press to wrap yourself in a shimmering Space Stone force field. Nothing can hurt or move you, but you can't move either. It lasts up to 10 seconds, press again to drop it early, then needs 15 seconds to recharge.",
+        "icon": "/img/tree/space/force_field.png",
+        "smooth": false
+      },
+      {
+        "id": "telekinesis",
+        "x": 146.0,
+        "y": 64.0,
+        "title": "Telekinesis",
+        "description": "Hold the key to grab the creature or block you are looking at and hold it in front of you. Left-click to throw it.",
+        "icon": "/img/tree/space/telekinesis.png",
+        "smooth": true
+      },
+      {
+        "id": "jump_teleport",
+        "x": 191.0,
+        "y": 64.0,
+        "title": "Jump Teleport",
+        "description": "Opens a pair of portals and jumps you to the block you are looking at, up to 256 blocks away.",
+        "icon": "/img/tree/space/jump_teleport.png",
+        "smooth": false
+      },
+      {
+        "id": "teleport",
+        "x": 236.0,
+        "y": 64.0,
+        "title": "Portal",
+        "description": "Opens a menu where you choose a dimension and coordinates, then opens a portal there that anyone can walk through. Hit a portal to close it.",
+        "icon": "/img/tree/space/teleport.png",
+        "smooth": false
+      },
+      {
+        "id": "black_hole",
+        "x": 281.0,
+        "y": 64.0,
+        "title": "Black Hole",
+        "description": "Hold the key to grow a black hole in front of you, and left-click while holding to throw it. Let go without throwing and it shrinks away. It pulls everything in and destroys what it swallows. Needs the Power Stone too, and takes 1 minute to recharge.",
+        "icon": "/img/tree/space/black_hole.png",
+        "smooth": false
+      },
+      {
+        "id": "speed",
+        "x": 101.0,
+        "y": 124.0,
+        "title": "Speed",
+        "description": "Click to switch on or off. Makes you move faster.",
+        "icon": "/img/tree/space/speed.png",
+        "smooth": false
+      },
+      {
+        "id": "step_assist",
+        "x": 146.0,
+        "y": 124.0,
+        "title": "Step Assist",
+        "description": "Click to switch on or off. Lets you walk up full blocks without jumping.",
+        "icon": "/img/tree/space/step_assist.png",
+        "smooth": false
+      },
+      {
+        "id": "fall_immunity",
+        "x": 191.0,
+        "y": 124.0,
+        "title": "Fall Damage Immunity",
+        "description": "Click to switch on or off. You take no fall damage.",
+        "icon": "/img/tree/space/fall_immunity.png",
+        "smooth": false
+      },
+      {
+        "id": "water_breathing",
+        "x": 236.0,
+        "y": 124.0,
+        "title": "Water Breathing",
+        "description": "Click to switch on or off. You never run out of air underwater.",
+        "icon": "/img/tree/space/water_breathing.png",
+        "smooth": false
+      },
+      {
+        "id": "fluid_walking",
+        "x": 281.0,
+        "y": 124.0,
+        "title": "Fluid Walking",
+        "description": "Click to switch on or off. Lets you walk on water and lava.",
+        "icon": "/img/tree/space/fluid_walking.png",
+        "smooth": false
+      }
+    ]
+  },
+  "reality": {
+    "name": "Reality Stone",
+    "width": 332,
+    "height": 215,
+    "window": "/img/tree/reality/window.png",
+    "frame": "/img/tree/reality/frame.png",
+    "nodeSize": 26,
+    "nodes": [
+      {
+        "id": "save_block",
+        "x": 109.0,
+        "y": 67.0,
+        "title": "Save Block",
+        "description": "Saves the block you look at. Look at nothing to save air instead.",
+        "icon": "/img/tree/reality/save_block.png",
+        "smooth": true
+      },
+      {
+        "id": "change_block",
+        "x": 154.0,
+        "y": 67.0,
+        "title": "Change Block",
+        "description": "Turns the block you look at into your saved block, or a whole sphere while sneaking. With air saved, it turns the creature or blocks you look at into bubbles.",
+        "icon": "/img/tree/reality/change_block.gif",
+        "smooth": false
+      },
+      {
+        "id": "invisibility",
+        "x": 199.0,
+        "y": 67.0,
+        "title": "Invisibility",
+        "description": "Press to turn invisible. Press again to be seen.",
+        "icon": "/img/tree/reality/invisibility.png",
+        "smooth": false
+      },
+      {
+        "id": "size_toggle",
+        "x": 109.0,
+        "y": 127.0,
+        "title": "Size Change",
+        "description": "Switch it on to change your size, starting from normal: scroll up to grow (up to 5 times bigger) and down to shrink (down to a tenth). Bigger means more reach, health and strength. Switch it off to go back to normal.",
+        "icon": "/img/tree/reality/size_toggle.png",
+        "smooth": false
+      },
+      {
+        "id": "disguise",
+        "x": 154.0,
+        "y": 127.0,
+        "title": "Disguise",
+        "description": "Opens a menu where you type any Minecraft player's name to take on their skin, arm size, name and name tag. Press Reset to look like yourself again.",
+        "icon": "/img/tree/reality/disguise.png",
+        "smooth": true
+      }
+    ]
+  },
+  "soul": {
+    "name": "Soul Stone",
+    "width": 340,
+    "height": 204,
+    "window": "/img/tree/soul/window.png",
+    "frame": "/img/tree/soul/frame.png",
+    "nodeSize": 26,
+    "nodes": [
+      {
+        "id": "glow",
+        "x": 89.5,
+        "y": 33.0,
+        "title": "Soul Sight",
+        "description": "Hold the key to see the souls of every creature around you, even through walls.",
+        "icon": "/img/tree/soul/glow.png",
+        "smooth": false
+      },
+      {
+        "id": "health",
+        "x": 134.5,
+        "y": 33.0,
+        "title": "Health Boost",
+        "description": "Click to switch on or off. Gives you almost endless hearts.",
+        "icon": "/img/tree/soul/health.png",
+        "smooth": false
+      },
+      {
+        "id": "regeneration",
+        "x": 179.5,
+        "y": 33.0,
+        "title": "Regeneration",
+        "description": "Click to switch on or off. Heals you almost instantly.",
+        "icon": "/img/tree/soul/regeneration.png",
+        "smooth": false
+      },
+      {
+        "id": "saturation",
+        "x": 89.5,
+        "y": 93.0,
+        "title": "Saturation",
+        "description": "Click to switch on or off. Keeps you from ever getting hungry.",
+        "icon": "/img/tree/soul/saturation.png",
+        "smooth": false
+      },
+      {
+        "id": "effect_immunity",
+        "x": 134.5,
+        "y": 93.0,
+        "title": "Effect Immunity",
+        "description": "Click to switch on or off. While on, no harmful effect like poison, wither, slowness or blindness can touch you.",
+        "icon": "/img/tree/soul/effect_immunity.png",
+        "smooth": false
+      },
+      {
+        "id": "immortality",
+        "x": 179.5,
+        "y": 93.0,
+        "title": "Immortality",
+        "description": "Needs all six stones in the gauntlet. Click to switch on or off. While on, nothing can hurt you, apart from /kill and the void.",
+        "icon": "/img/tree/soul/immortality.png",
+        "smooth": false
+      },
+      {
+        "id": "snap",
+        "x": 224.5,
+        "y": 93.0,
+        "title": "Snap",
+        "description": "Press once to raise the gauntlet, press again to snap. Half of all living things crumble to dust. Needs all six stones in the gauntlet, and the gauntlet needs a full day to recover.",
+        "icon": "/img/tree/soul/snap.png",
+        "smooth": false
+      },
+      {
+        "id": "instant_respawn",
+        "x": 89.5,
+        "y": 153.0,
+        "title": "Instant Respawn",
+        "description": "Click to switch on or off. Skips the death screen so you come straight back.",
+        "icon": "/img/tree/soul/instant_respawn.png",
+        "smooth": true
+      },
+      {
+        "id": "breath",
+        "x": 134.5,
+        "y": 153.0,
+        "title": "Endless Breath",
+        "description": "Click to switch on or off. Gives you ten times the air and refills it ten times faster.",
+        "icon": "/img/tree/soul/breath.png",
+        "smooth": false
+      },
+      {
+        "id": "sculk_immunity",
+        "x": 179.5,
+        "y": 153.0,
+        "title": "Sculk Immunity",
+        "description": "Click to switch on or off. Your footsteps no longer trigger sculk sensors or Wardens.",
+        "icon": "/img/tree/soul/sculk_immunity.png",
+        "smooth": true
+      }
+    ]
+  },
+  "time": {
+    "name": "Time Stone",
+    "width": 380,
+    "height": 196,
+    "window": "/img/tree/time/window.png",
+    "frame": "/img/tree/time/frame.png",
+    "nodeSize": 26,
+    "nodes": [
+      {
+        "id": "fast_forward",
+        "x": 154.5,
+        "y": 89.0,
+        "title": "Fast Forward",
+        "description": "Hold the key to make the day pass quickly.",
+        "icon": "/img/tree/time/fast_forward.png",
+        "smooth": false
+      },
+      {
+        "id": "stop_time",
+        "x": 199.5,
+        "y": 89.0,
+        "title": "Stop Time",
+        "description": "Press the key to stop the day and night cycle. Press it again to let time run again.",
+        "icon": "/img/tree/time/stop_time.png",
+        "smooth": true
+      }
+    ]
+  },
+  "mind": {
+    "name": "Mind Stone",
+    "width": 286,
+    "height": 204,
+    "window": "/img/tree/mind/window.png",
+    "frame": "/img/tree/mind/frame.png",
+    "nodeSize": 26,
+    "nodes": [
+      {
+        "id": "pacify",
+        "x": 85.0,
+        "y": 63.0,
+        "title": "Pacify",
+        "description": "Calms every creature around you. They never attack anyone again until you turn them hostile.",
+        "icon": "/img/tree/mind/pacify.png",
+        "smooth": true
+      },
+      {
+        "id": "hostilify",
+        "x": 130.0,
+        "y": 63.0,
+        "title": "Hostilify",
+        "description": "Frees the minds of the creatures around you and turns each one on its nearest neighbour.",
+        "icon": "/img/tree/mind/hostilify.png",
+        "smooth": true
+      },
+      {
+        "id": "intangibility",
+        "x": 175.0,
+        "y": 63.0,
+        "title": "Intangibility",
+        "description": "Press to phase through walls, and through floors while flying. Press again to turn solid.",
+        "icon": "/img/tree/mind/intangibility.png",
+        "smooth": true
+      },
+      {
+        "id": "flight",
+        "x": 85.0,
+        "y": 123.0,
+        "title": "Flight",
+        "description": "Click to switch on or off. Lets you float and fly silently like Vision: double jump to lift off, hover in place, and sprint to glide faster.",
+        "icon": "/img/tree/mind/flight.png",
+        "smooth": false
+      },
+      {
+        "id": "night_vision",
+        "x": 130.0,
+        "y": 123.0,
+        "title": "Night Vision",
+        "description": "Click to switch on or off. Lets you see in the dark.",
+        "icon": "/img/tree/mind/night_vision.png",
+        "smooth": false
+      },
+      {
+        "id": "unlock_recipes",
+        "x": 175.0,
+        "y": 123.0,
+        "title": "All Recipes",
+        "description": "The Mind Stone teaches you every recipe.",
+        "icon": "/img/tree/mind/unlock_recipes.png",
+        "smooth": false
+      }
+    ]
+  }
+}
