@@ -5,37 +5,37 @@ sidebar_label: Getting Started
 
 # Getting Started
 
-Infinity Stone Core brings the six Infinity Stones and the Infinity Gauntlet to Minecraft. Rather than being a simple port, this mod’s goal is to expand and modernise every aspect of the original Lucraft Core “Infinity experience" from 1.12.2, adapting it to 26.1.2, with the new features of Palladium 5 and Neoforge.
+Infinity Stone Core adds the six Infinity Stones and the Infinity Gauntlet to Minecraft. It is not a simple port. It takes the Lucraft Core Infinity Stones from 1.12.2 and makes them new for Minecraft 26.1.2, with Palladium 5 and NeoForge.
 
-## What you need
+## Requirements
 
-Infinity Stone Core needs ![Palladium](/img/compat/palladium.png) [Palladium](https://modrinth.com/mod/threetag-palladium) 5.0.0 or newer to run, so install that alongside it. It runs on Minecraft 26.1.2 with NeoForge.
+Infinity Stone Core needs ![Palladium](/img/compat/palladium.png) [Palladium](https://modrinth.com/mod/threetag-palladium) 5.0.0 or newer. Install Palladium with it. The mod runs on Minecraft 26.1.2 with NeoForge.
 
-Optional Dependencies:
+Optional mods:
 
-- ![Curios](/img/compat/curios.png) [Curios](https://modrinth.com/mod/curios) adds a hands slot you can wear the gauntlet in.
-- ![JEI](/img/compat/jei.png) [JEI](https://modrinth.com/mod/jei) shows the gauntlet's anvil recipe and where to find the cast.
+- ![Curios](/img/compat/curios.png) [Curios](https://modrinth.com/mod/curios) adds a hands slot for the gauntlet.
+- ![JEI](/img/compat/jei.png) [JEI](https://modrinth.com/mod/jei) shows the anvil recipe for the gauntlet and where to find the cast.
 
-## What's in the mod
+## Contents
 
 ### The Infinity Stones
 
-- The [Power Stone](stones/power-stone.md) 
-- The [Space Stone](stones/space-stone.md) 
-- The [Reality Stone](stones/reality-stone.md) 
-- The [Soul Stone](stones/soul-stone.md) 
-- The [Time Stone](stones/time-stone.md) 
+- The [Power Stone](stones/power-stone.md)
+- The [Space Stone](stones/space-stone.md)
+- The [Reality Stone](stones/reality-stone.md)
+- The [Soul Stone](stones/soul-stone.md)
+- The [Time Stone](stones/time-stone.md)
 - The [Mind Stone](stones/mind-stone.md)
 
-You'll find each stone in its own [structure](gauntlet/stone-temples.md).
+Each stone is in its own [temple](gauntlet/stone-temples.md).
 
 ### The Infinity Gauntlet
 
-The [Infinity Gauntlet](gauntlet/index.md) holds up to six stones at once. You'll need to find its cast first and [craft it](gauntlet/crafting.md). Insert every stone and you unlock the [Snap](gauntlet/snap.md).
+The [Infinity Gauntlet](gauntlet/index.md) holds a maximum of six stones. First, find its cast. Then [craft the gauntlet](gauntlet/crafting.md). Put all six stones in the gauntlet to unlock the [Snap](gauntlet/snap.md).
 
-## Holding the stones
+## How to use the stones
 
-You can use a stone's powers in two ways:
+You can use the powers of a stone in two ways:
 
-- **Hold it in your hand.** Be careful with the Power Stone: holding it without the gauntlet slowly [burns you up](stones/power-stone.md#holding-it-without-the-gauntlet).
-- **Inserted into the gauntlet.** Wear the gauntlet in your main hand, your offhand or the Curios hands slot, and you get the powers of every stone inside it.
+- **Hold the stone in your hand.** Be careful with the Power Stone. If you hold it without the gauntlet, it [burns you](stones/power-stone.md#holding-it-without-the-gauntlet).
+- **Put the stone in the gauntlet.** Wear the gauntlet in your main hand, your off hand or the Curios hands slot. You get the powers of all stones in the gauntlet.

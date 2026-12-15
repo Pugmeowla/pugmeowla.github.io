@@ -5,16 +5,16 @@ sidebar_label: Overview
 
 # Addon Development
 
-Almost everything in Infinity Stone Core is built with [Palladium](https://modrinth.com/mod/threetag-palladium) data: each stone is a Palladium power, written in JSON. That means you can change the stones or build your own powers with an addon pack.
+Almost all of Infinity Stone Core uses [Palladium](https://modrinth.com/mod/threetag-palladium) data. Each stone is a Palladium power in JSON. Thus, you can change the stones or make your own powers with an addon pack.
 
 ## The stone powers
 
 Each stone is a power in `data/infinity/palladium/power/`:
 
-| Power | What it is |
+| Power | Description |
 |---|---|
 | `infinity:power_stone` | The Power Stone |
-| `infinity:power_stone_held` | Power Cyclone and Burnout, while the Power Stone is held without the gauntlet |
+| `infinity:power_stone_held` | Power Cyclone and Burnout, while you hold the Power Stone without the gauntlet |
 | `infinity:space_stone` | The Space Stone |
 | `infinity:reality_stone` | The Reality Stone |
 | `infinity:soul_stone` | The Soul Stone |
@@ -23,13 +23,16 @@ Each stone is a power in `data/infinity/palladium/power/`:
 
 ## What the mod adds to Palladium
 
-Infinity Stone Core adds new:
+Infinity Stone Core adds:
 
-- [Abilities](abilities.md), like the Black Hole, Telekinesis and the Snap
-- [Conditions and values](conditions-and-values.md), for checking what's inside the gauntlet and how it's being worn
+- [Abilities](abilities.md), for example throwable weapons, worn projectiles, body damage and regeneration, the Black Hole, Telekinesis and the Snap.
+- [Conditions, values and MoLang queries](conditions-and-values.md), for example to check the contents of the gauntlet and how the player wears it.
 
-Palladium's in-game documentation lists all of them too. Thanks Lucas :)
+The Palladium documentation in the game also shows all of them. Thanks Lucas :)
 
+## Performance
+
+The throwable weapon, worn projectile and body abilities do nothing for players and mobs that do not use them. They do not add data to these entities.
 
 ## Gauntlet slots
 

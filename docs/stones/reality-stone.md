@@ -14,4 +14,4 @@ import SkillTree from '@site/src/components/SkillTree';
 
 <SkillTree stone="reality" />
 
-Some blocks can't be saved or changed, like bedrock, portals, spawners, command blocks and test blocks. You can change that list in the [config](../commands-and-config.md#reality-stone).
+The Reality Stone cannot save or change some blocks, for example bedrock, portals, spawners, command blocks and test blocks. You can change this list in the [config](../commands-and-config.md#reality-stone).

@@ -7,17 +7,17 @@ import {Recipe, Step, Down, Flow} from '@site/src/components/Recipe';
 
 # Crafting the Gauntlet
 
-The Infinity Gauntlet is made the old LucraftCore way: you find a cast and craft it with plates of gold-titanium alloy.
+You make the Infinity Gauntlet in the old Lucraft Core way. Find a cast, then craft the gauntlet with plates of gold-titanium alloy.
 
 ## The Infinity Gauntlet Cast
 
 ![Infinity Gauntlet Cast](/img/items/infinity_gauntlet_cast.png)
 
-You can't craft the cast. Look for it in the chest of a village weaponsmith.
+You cannot craft the cast. Find it in the chest of a village weaponsmith.
 
 ## The Hammer
 
-The Hammer crushes ingots into dust and flattens them into plates. It stays in the crafting grid every time you use it.
+The Hammer crushes ingots into dust and makes ingots into plates. It stays in the crafting grid each time you use it.
 
 <Flow>
   <Recipe
@@ -47,6 +47,6 @@ The Hammer crushes ingots into dust and flattens them into plates. It stays in t
   <Recipe type="anvil" input={['infinity_gauntlet_cast', 'gold_titanium_alloy_plate', 1, 6]} result="infinity_gauntlet" cost={20} />
 </Flow>
 
-Titanium comes from Palladium. Gold and titanium dust can also be smelted back into ingots.
+Titanium comes from Palladium. You can also smelt gold dust and titanium dust back into ingots.
 
-If you have ![JEI](/img/compat/jei.png) [JEI](https://modrinth.com/mod/jei) installed, it shows the anvil recipe and where to find the cast.
+If ![JEI](/img/compat/jei.png) [JEI](https://modrinth.com/mod/jei) is installed, it shows the anvil recipe and where to find the cast.

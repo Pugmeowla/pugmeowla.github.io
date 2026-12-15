@@ -7,27 +7,27 @@ sidebar_label: Overview
 
 ![Infinity Gauntlet](/img/infinity_gauntlet.png)
 
-The Infinity Gauntlet holds up to six Infinity Stones at once, so you can use every stone's powers without switching items.
+The Infinity Gauntlet holds a maximum of six Infinity Stones. With the gauntlet, you can use the powers of all its stones and you do not have to change items.
 
-## Inserting the stones
+## Put the stones in
 
-Hold the gauntlet in your main hand and use it to open its menu using right click. Each stone has its own slot.
+Hold the gauntlet in your main hand and right click to open its menu. Each stone has its own slot.
 
-## Wearing it
+## Wear it
 
-The gauntlet gives you the powers of the stones inside it when you equip it in one of these places. If you have more than one gauntlet, the first one in this order counts:
+The gauntlet gives you the powers of its stones when you wear it in one of these places. If you have more than one gauntlet, the first gauntlet in this order counts:
 
-1. The Curios hands slot, if you have [Curios](https://modrinth.com/mod/curios) installed
+1. The Curios hands slot, if [Curios](https://modrinth.com/mod/curios) is installed
 2. Your off hand
 3. Your main hand
 
-The gauntlet has both wide and slim arms versions depending on your skin.
+The gauntlet has a model for wide arms and a model for slim arms. It uses the model that agrees with your skin.
 
 ![The Infinity Gauntlet worn with all six stones in](/img/infinity_gauntlet_worn.png)
 
-## Powers that need every stone
+## Powers that need all six stones
 
-Some powers only work when all six stones are inserted into the gauntlet:
+Some powers work only when all six stones are in the gauntlet:
 
 - [The Snap](snap.md)
 - [Immortality](../stones/soul-stone.md#abilities)

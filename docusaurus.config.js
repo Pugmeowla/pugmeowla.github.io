@@ -52,8 +52,8 @@ const config = {
       navbar: {
         title: "Pugmeowla's Wiki",
         logo: {
-          alt: 'Infinity Stone Core',
-          src: 'img/logo.png',
+          alt: 'Pugmeowla',
+          src: 'img/pfp.png',
         },
         items: [
           {

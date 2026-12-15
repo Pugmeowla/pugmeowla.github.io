@@ -7,26 +7,26 @@ sidebar_label: The Snap
 
 ![The Snap](/img/icons/snap.png)
 
-With all six stones in the gauntlet, you can snap your fingers and wipe out half of all life.
+With all six stones in the gauntlet, you can snap your fingers to kill half of all life.
 
 ## How to snap
 
-The Snap is the fifth ability on the Soul Stone's page of the ability bar. It only unlocks once all six stones are in the gauntlet you're wearing.
+The Snap is the fifth ability on the Soul Stone page of the ability bar. It unlocks only when all six stones are in the gauntlet that you wear.
 
-1. **Press it once** to raise the gauntlet into the snap pose. 
-2. **Press it again within 10 seconds of the first time** to snap. If you wait too long, your arm comes back down.
+1. **Push the key one time** to lift the gauntlet into the snap pose.
+2. **Push the key again within 10 seconds** to snap. If you wait too long, your arm goes down again.
 
-This is so you don't snap by accident.
+This prevents an accidental snap.
 
 ## What happens
 
-- **Half of every living creature** loaded anywhere on the server is picked at random, players included. They freeze in place, crumble away into grey dust pixel by pixel, and die.
-- **Every player within 64 blocks**, including you, is blinded by a white flash.
+- **Half of all living creatures** loaded on the server are selected at random, players too. They stop, turn to grey dust one pixel at a time, and die.
+- **All players within 64 blocks**, you too, get a white flash that blinds them.
 
-Players in creative or spectator mode, "not alive" entities, the Ender Dragon and the Wither are spared too.
+The snap does not select players in creative or spectator mode, entities that are not alive, the Ender Dragon or the Wither.
 
-## Recovering
+## Recharge
 
-After a snap, the gauntlet needs **one full Minecraft day** to recover. The cooldown is stored on the gauntlet itself, so taking it off or switching gauntlets doesn't get around it. While it recovers, the ability icon shows an empty gauntlet.
+After a snap, the gauntlet needs **one full Minecraft day** to recharge. The gauntlet keeps the cooldown. If you remove the gauntlet or use a different gauntlet, the cooldown does not change. During the recharge, the ability icon shows an empty gauntlet.
 
 Operators can reset the cooldown with a [command](../commands-and-config.md#commands).

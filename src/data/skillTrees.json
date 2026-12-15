@@ -12,7 +12,7 @@
         "x": 135.0,
         "y": 59.0,
         "title": "Damage Control",
-        "description": "Switch it on to control the Power Stone: scroll up or down to change the Power Level (0 to 11). Each level doubles your attack damage. Switch it off to scroll your hotbar normally.",
+        "description": "Turn it on to control the Power Stone. Scroll up or down to change the Power Level, from 0 to 11. Each level makes your attack damage two times stronger. Turn it off to scroll the hotbar normally.",
         "icon": "/img/tree/power/size_toggle.png",
         "smooth": false
       },
@@ -21,7 +21,7 @@
         "x": 180.0,
         "y": 59.0,
         "title": "Power Blast",
-        "description": "Hold the key to fire a purple energy beam from the gauntlet. Its damage doubles with every Power Level, like your punches. With all six stones and Power Level 11, it turns into a rainbow beam.",
+        "description": "Hold the key to fire a purple energy beam from the gauntlet. Each Power Level makes its damage two times stronger, as with your punches. With all six stones and Power Level 11, the beam has all colours.",
         "icon": "/img/tree/power/power_blast.png",
         "smooth": false
       },
@@ -30,7 +30,7 @@
         "x": 225.0,
         "y": 59.0,
         "title": "Rocket Burst",
-        "description": "Press to launch Power Stone rockets that drift up and wander erratically, exploding when they hit something or after a few seconds. One rocket per Power Level, starting at one at level 0. Recharges in 5 seconds.",
+        "description": "Push to launch Power Stone rockets. They go up and move in random directions. They explode when they hit something, or after a few seconds. You get one rocket for each Power Level, and one rocket at level 0. Recharges in 5 seconds.",
         "icon": "/img/tree/power/rocket_burst.png",
         "smooth": false
       },
@@ -39,7 +39,7 @@
         "x": 135.0,
         "y": 119.0,
         "title": "Knockback Resistance",
-        "description": "Click to switch on or off. Nothing can knock you back.",
+        "description": "Click to turn on or off. Nothing can push you back.",
         "icon": "/img/tree/power/knockback_resistance.png",
         "smooth": false
       }
@@ -58,7 +58,7 @@
         "x": 101.0,
         "y": 64.0,
         "title": "Force Field",
-        "description": "Press to wrap yourself in a shimmering Space Stone force field. Nothing can hurt or move you, but you can't move either. It lasts up to 10 seconds, press again to drop it early, then needs 15 seconds to recharge.",
+        "description": "Push to put a Space Stone force field around you. Nothing can hurt or move you, but you cannot move. It stays for a maximum of 10 seconds. Push again to remove it before that. Recharges in 15 seconds.",
         "icon": "/img/tree/space/force_field.png",
         "smooth": false
       },
@@ -67,7 +67,7 @@
         "x": 146.0,
         "y": 64.0,
         "title": "Telekinesis",
-        "description": "Hold the key to grab the creature or block you are looking at and hold it in front of you. Left-click to throw it.",
+        "description": "Hold the key to pick up the creature or block that you look at. It stays in front of you. Left click to throw it.",
         "icon": "/img/tree/space/telekinesis.png",
         "smooth": true
       },
@@ -76,7 +76,7 @@
         "x": 191.0,
         "y": 64.0,
         "title": "Jump Teleport",
-        "description": "Opens a pair of portals and jumps you to the block you are looking at, up to 256 blocks away.",
+        "description": "Opens two portals and moves you to the block that you look at. The maximum distance is 256 blocks.",
         "icon": "/img/tree/space/jump_teleport.png",
         "smooth": false
       },
@@ -85,7 +85,7 @@
         "x": 236.0,
         "y": 64.0,
         "title": "Portal",
-        "description": "Opens a menu where you choose a dimension and coordinates, then opens a portal there that anyone can walk through. Hit a portal to close it.",
+        "description": "Opens a menu. Select a dimension and coordinates to open a portal there. All players and creatures can go through the portal. Hit a portal to close it.",
         "icon": "/img/tree/space/teleport.png",
         "smooth": false
       },
@@ -94,7 +94,7 @@
         "x": 281.0,
         "y": 64.0,
         "title": "Black Hole",
-        "description": "Hold the key to grow a black hole in front of you, and left-click while holding to throw it. Let go without throwing and it shrinks away. It pulls everything in and destroys what it swallows. Needs the Power Stone too, and takes 1 minute to recharge.",
+        "description": "Hold the key to make a black hole in front of you. It pulls in all things near it and destroys them. Left click while you hold the key to throw it. If you release the key and do not throw it, the black hole becomes smaller and goes away. You also need the Power Stone. Recharges in 1 minute.",
         "icon": "/img/tree/space/black_hole.png",
         "smooth": false
       },
@@ -103,7 +103,7 @@
         "x": 101.0,
         "y": 124.0,
         "title": "Speed",
-        "description": "Click to switch on or off. Makes you move faster.",
+        "description": "Click to turn on or off. You move faster.",
         "icon": "/img/tree/space/speed.png",
         "smooth": false
       },
@@ -112,7 +112,7 @@
         "x": 146.0,
         "y": 124.0,
         "title": "Step Assist",
-        "description": "Click to switch on or off. Lets you walk up full blocks without jumping.",
+        "description": "Click to turn on or off. You walk up full blocks with no jump.",
         "icon": "/img/tree/space/step_assist.png",
         "smooth": false
       },
@@ -121,7 +121,7 @@
         "x": 191.0,
         "y": 124.0,
         "title": "Fall Damage Immunity",
-        "description": "Click to switch on or off. You take no fall damage.",
+        "description": "Click to turn on or off. Falls do not hurt you.",
         "icon": "/img/tree/space/fall_immunity.png",
         "smooth": false
       },
@@ -130,7 +130,7 @@
         "x": 236.0,
         "y": 124.0,
         "title": "Water Breathing",
-        "description": "Click to switch on or off. You never run out of air underwater.",
+        "description": "Click to turn on or off. You can breathe under water.",
         "icon": "/img/tree/space/water_breathing.png",
         "smooth": false
       },
@@ -139,7 +139,7 @@
         "x": 281.0,
         "y": 124.0,
         "title": "Fluid Walking",
-        "description": "Click to switch on or off. Lets you walk on water and lava.",
+        "description": "Click to turn on or off. You can walk on water and lava.",
         "icon": "/img/tree/space/fluid_walking.png",
         "smooth": false
       }
@@ -158,7 +158,7 @@
         "x": 109.0,
         "y": 67.0,
         "title": "Save Block",
-        "description": "Saves the block you look at. Look at nothing to save air instead.",
+        "description": "Saves the block that you look at. If you look at no block, it saves air.",
         "icon": "/img/tree/reality/save_block.png",
         "smooth": true
       },
@@ -167,7 +167,7 @@
         "x": 154.0,
         "y": 67.0,
         "title": "Change Block",
-        "description": "Turns the block you look at into your saved block, or a whole sphere while sneaking. With air saved, it turns the creature or blocks you look at into bubbles.",
+        "description": "Changes the block that you look at into your saved block. While you sneak, it changes a full sphere of blocks. If your saved block is air, it changes the creature or blocks that you look at into bubbles.",
         "icon": "/img/tree/reality/change_block.gif",
         "smooth": false
       },
@@ -176,7 +176,7 @@
         "x": 199.0,
         "y": 67.0,
         "title": "Invisibility",
-        "description": "Press to turn invisible. Press again to be seen.",
+        "description": "Push to become invisible. Push again to become visible.",
         "icon": "/img/tree/reality/invisibility.png",
         "smooth": false
       },
@@ -185,7 +185,7 @@
         "x": 109.0,
         "y": 127.0,
         "title": "Size Change",
-        "description": "Switch it on to change your size, starting from normal: scroll up to grow (up to 5 times bigger) and down to shrink (down to a tenth). Bigger means more reach, health and strength. Switch it off to go back to normal.",
+        "description": "Turn it on to change your size. Scroll up to grow, up to 5 times larger. Scroll down to shrink, down to one tenth. A larger size gives more reach, health and strength. Turn it off to go back to normal size.",
         "icon": "/img/tree/reality/size_toggle.png",
         "smooth": false
       },
@@ -194,7 +194,7 @@
         "x": 154.0,
         "y": 127.0,
         "title": "Disguise",
-        "description": "Opens a menu where you type any Minecraft player's name to take on their skin, arm size, name and name tag. Press Reset to look like yourself again.",
+        "description": "Opens a menu. Type the name of a Minecraft player to get their skin, arm size, name and name tag. Push Reset to look like yourself again.",
         "icon": "/img/tree/reality/disguise.png",
         "smooth": true
       }
@@ -213,7 +213,7 @@
         "x": 89.5,
         "y": 33.0,
         "title": "Soul Sight",
-        "description": "Hold the key to see the souls of every creature around you, even through walls.",
+        "description": "Hold the key to see the souls of all creatures near you, also through walls.",
         "icon": "/img/tree/soul/glow.png",
         "smooth": false
       },
@@ -222,7 +222,7 @@
         "x": 134.5,
         "y": 33.0,
         "title": "Health Boost",
-        "description": "Click to switch on or off. Gives you almost endless hearts.",
+        "description": "Click to turn on or off. Gives you a very large number of hearts.",
         "icon": "/img/tree/soul/health.png",
         "smooth": false
       },
@@ -231,7 +231,7 @@
         "x": 179.5,
         "y": 33.0,
         "title": "Regeneration",
-        "description": "Click to switch on or off. Heals you almost instantly.",
+        "description": "Click to turn on or off. You heal almost immediately.",
         "icon": "/img/tree/soul/regeneration.png",
         "smooth": false
       },
@@ -240,7 +240,7 @@
         "x": 89.5,
         "y": 93.0,
         "title": "Saturation",
-        "description": "Click to switch on or off. Keeps you from ever getting hungry.",
+        "description": "Click to turn on or off. You do not become hungry.",
         "icon": "/img/tree/soul/saturation.png",
         "smooth": false
       },
@@ -249,7 +249,7 @@
         "x": 134.5,
         "y": 93.0,
         "title": "Effect Immunity",
-        "description": "Click to switch on or off. While on, no harmful effect like poison, wither, slowness or blindness can touch you.",
+        "description": "Click to turn on or off. While it is on, harmful effects such as poison, wither, slowness and blindness do not affect you.",
         "icon": "/img/tree/soul/effect_immunity.png",
         "smooth": false
       },
@@ -258,7 +258,7 @@
         "x": 179.5,
         "y": 93.0,
         "title": "Immortality",
-        "description": "Needs all six stones in the gauntlet. Click to switch on or off. While on, nothing can hurt you, apart from /kill and the void.",
+        "description": "You need all six stones in the gauntlet. Click to turn on or off. While it is on, nothing can hurt you, except /kill and the void.",
         "icon": "/img/tree/soul/immortality.png",
         "smooth": false
       },
@@ -267,7 +267,7 @@
         "x": 224.5,
         "y": 93.0,
         "title": "Snap",
-        "description": "Press once to raise the gauntlet, press again to snap. Half of all living things crumble to dust. Needs all six stones in the gauntlet, and the gauntlet needs a full day to recover.",
+        "description": "Push one time to lift the gauntlet. Push again to snap. Half of all living things turn to dust. You need all six stones in the gauntlet. After a snap, the gauntlet needs one full day to recharge.",
         "icon": "/img/tree/soul/snap.png",
         "smooth": false
       },
@@ -276,7 +276,7 @@
         "x": 89.5,
         "y": 153.0,
         "title": "Instant Respawn",
-        "description": "Click to switch on or off. Skips the death screen so you come straight back.",
+        "description": "Click to turn on or off. You do not see the death screen. You come back immediately.",
         "icon": "/img/tree/soul/instant_respawn.png",
         "smooth": true
       },
@@ -285,7 +285,7 @@
         "x": 134.5,
         "y": 153.0,
         "title": "Endless Breath",
-        "description": "Click to switch on or off. Gives you ten times the air and refills it ten times faster.",
+        "description": "Click to turn on or off. You have ten times more air, and your air fills ten times faster.",
         "icon": "/img/tree/soul/breath.png",
         "smooth": false
       },
@@ -294,7 +294,7 @@
         "x": 179.5,
         "y": 153.0,
         "title": "Sculk Immunity",
-        "description": "Click to switch on or off. Your footsteps no longer trigger sculk sensors or Wardens.",
+        "description": "Click to turn on or off. Your steps do not activate sculk sensors or Wardens.",
         "icon": "/img/tree/soul/sculk_immunity.png",
         "smooth": true
       }
@@ -313,7 +313,7 @@
         "x": 154.5,
         "y": 89.0,
         "title": "Fast Forward",
-        "description": "Hold the key to make the day pass quickly.",
+        "description": "Hold the key to make the day go quickly.",
         "icon": "/img/tree/time/fast_forward.png",
         "smooth": false
       },
@@ -322,7 +322,7 @@
         "x": 199.5,
         "y": 89.0,
         "title": "Stop Time",
-        "description": "Press the key to stop the day and night cycle. Press it again to let time run again.",
+        "description": "Push the key to stop the day and night cycle. Push it again to start time again.",
         "icon": "/img/tree/time/stop_time.png",
         "smooth": true
       }
@@ -341,7 +341,7 @@
         "x": 85.0,
         "y": 63.0,
         "title": "Pacify",
-        "description": "Calms every creature around you. They never attack anyone again until you turn them hostile.",
+        "description": "Makes all creatures near you calm. They do not attack again until you make them hostile.",
         "icon": "/img/tree/mind/pacify.png",
         "smooth": true
       },
@@ -350,7 +350,7 @@
         "x": 130.0,
         "y": 63.0,
         "title": "Hostilify",
-        "description": "Frees the minds of the creatures around you and turns each one on its nearest neighbour.",
+        "description": "Releases the minds of the creatures near you. Each creature attacks its nearest neighbour.",
         "icon": "/img/tree/mind/hostilify.png",
         "smooth": true
       },
@@ -359,7 +359,7 @@
         "x": 175.0,
         "y": 63.0,
         "title": "Intangibility",
-        "description": "Press to phase through walls, and through floors while flying. Press again to turn solid.",
+        "description": "Push to go through walls. While you fly, you also go through floors. Push again to become solid.",
         "icon": "/img/tree/mind/intangibility.png",
         "smooth": true
       },
@@ -368,7 +368,7 @@
         "x": 85.0,
         "y": 123.0,
         "title": "Flight",
-        "description": "Click to switch on or off. Lets you float and fly silently like Vision: double jump to lift off, hover in place, and sprint to glide faster.",
+        "description": "Click to turn on or off. You float and fly silently, as Vision does. Double jump to go up. You can stay in one position in the air. Sprint to fly faster.",
         "icon": "/img/tree/mind/flight.png",
         "smooth": false
       },
@@ -377,7 +377,7 @@
         "x": 130.0,
         "y": 123.0,
         "title": "Night Vision",
-        "description": "Click to switch on or off. Lets you see in the dark.",
+        "description": "Click to turn on or off. You can see in the dark.",
         "icon": "/img/tree/mind/night_vision.png",
         "smooth": false
       },
@@ -386,7 +386,7 @@
         "x": 175.0,
         "y": 123.0,
         "title": "All Recipes",
-        "description": "The Mind Stone teaches you every recipe.",
+        "description": "The Mind Stone gives you all recipes.",
         "icon": "/img/tree/mind/unlock_recipes.png",
         "smooth": false
       }

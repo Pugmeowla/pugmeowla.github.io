@@ -12,7 +12,7 @@ import SkillTree from '@site/src/components/SkillTree';
 
 ## Power Level
 
-Everything the Power Stone does depends on your **Power Level**, from 0 to 11. It shows up as a purple energy bar in your ability GUI. Turn on **Damage Control** and scroll to change it. Each level **doubles your attack damage**.
+All Power Stone abilities use your **Power Level**, from 0 to 11. A purple energy bar in your ability menu shows the level. Turn on **Damage Control** and scroll to change it. Each level makes your **attack damage two times stronger**.
 
 ## Abilities
 
@@ -20,9 +20,9 @@ Everything the Power Stone does depends on your **Power Level**, from 0 to 11. I
 
 ## Holding it without the gauntlet
 
-The Power Stone isn't meant to be held in a bare hand. While you hold it on its own:
+Do not hold the Power Stone in your bare hand. While you hold it without the gauntlet:
 
- - A tornado of dark and purple particles surround you and grows taller and launches Power Stone rockets.
- - The stone burns through you. Cracks of purple energy spread over your skin, and you lose 1 heart every second. 
+- A tornado of dark and purple smoke grows around you. It launches Power Stone rockets.
+- The stone burns you. Lines of purple energy spread on your skin, and you lose 1 heart of max health each second. When you have no max health left, you explode.
 
-Let go of the stone in time and you'll slowly recover.
+Release the stone in time and you recover slowly.
