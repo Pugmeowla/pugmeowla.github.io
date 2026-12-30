@@ -3,6 +3,8 @@ sidebar_position: 7
 sidebar_label: Stats and Enchantments
 ---
 
+import Shots from '@site/src/components/Shots';
+
 # Stats and Enchantments
 
 ## Item
@@ -57,3 +59,9 @@ You can not use these enchantments:
 - **Fire Aspect**, because the blades already burn enemies.
 - **Curse of Vanishing**, because you keep the blades when you die.
 - **Unbreaking** and **Mending**, because the blades do not break.
+
+<Shots
+  images={[
+    ['enchanted', 'Enchanted blades'],
+  ]}
+/>

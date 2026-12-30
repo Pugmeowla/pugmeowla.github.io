@@ -57,11 +57,6 @@ export default function Home() {
           <img src={useBaseUrl('/img/isc_banner.jpg')} alt="Pugmeowla's Infinity Stone Core" />
           <span className={styles.label}>Infinity Stone Core Wiki</span>
         </Link>
-
-        <Link className={styles.card} to="/blades-of-chaos/">
-          <img src={useBaseUrl('/img/gow_banner.jpg')} alt="Blades of Chaos" />
-          <span className={styles.label}>Blades of Chaos Wiki</span>
-        </Link>
       </main>
     </Layout>
   );

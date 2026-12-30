@@ -3,6 +3,8 @@ sidebar_position: 4
 sidebar_label: Mining and Smelting
 ---
 
+import Shots from '@site/src/components/Shots';
+
 # Mining and Smelting
 
 ## Ore veins
@@ -24,6 +26,13 @@ The blades mine ores like an iron pickaxe. They can take out diamonds, but not A
 
 [Auto Smelt](abilities.md#auto-smelt) turns the raw ore into ingots.
 
+<Shots
+  images={[
+    ['ore-throw', 'Throw a blade at the ore'],
+    ['ore-after', 'The full vein comes out with Efficiency V'],
+  ]}
+/>
+
 ## Smelt items in your hands
 
 1. Hold the blades in your main hand.
@@ -35,6 +44,12 @@ You get the finished item and the experience. If the result can be smelted again
 - You can not attack, throw or block while the blades smelt.
 - It does not work underwater.
 - The blades do not smelt tools and armor.
+
+<Shots
+  images={[
+    ['smelt', 'The blades smelt the item between them'],
+  ]}
+/>
 
 :::note
 The second blade uses your off hand. If you put an item there that the blades can not smelt, it goes back to your inventory.
@@ -59,6 +74,15 @@ The attacks and the thrown blades go through these blocks and break them:
 
 Be careful near your farm. The blades break crops that are not ready.
 
+<Shots
+  images={[
+    ['farm-above', 'Harvest a wheat field'],
+    ['farm-cactus', 'Cactus and bamboo'],
+    ['cobwebs', 'Cobwebs in a mineshaft'],
+    ['pots', 'Decorated pots'],
+  ]}
+/>
+
 ## Hit blocks with a thrown blade
 
 | Block | What happens |
@@ -76,3 +100,10 @@ Be careful near your farm. The blades break crops that are not ready.
 | Wet sponge | Dries it |
 
 The last four rows do not work in water.
+
+<Shots
+  images={[
+    ['honeycomb', 'Honeycomb from a bee nest'],
+    ['portal', 'Light a Nether portal'],
+  ]}
+/>

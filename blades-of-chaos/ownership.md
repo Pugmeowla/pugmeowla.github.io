@@ -3,6 +3,8 @@ sidebar_position: 6
 sidebar_label: Ownership
 ---
 
+import Shots from '@site/src/components/Shots';
+
 # Ownership
 
 The blades bind to the first player who gets them. The tooltip shows the name of the owner.
@@ -14,6 +16,12 @@ The blades bind to the first player who gets them. The tooltip shows the name of
 - If your inventory is full when they come back, a different item drops.
 - Commands such as `/clear` can not take them away from you.
 - Other players can not pick them up or keep them.
+
+<Shots
+  images={[
+    ['lava', 'You can not throw the blades into lava'],
+  ]}
+/>
 
 ## When you die
 
@@ -35,3 +43,10 @@ Nothing destroys the blades on the ground. Fire, lava and explosions do not dama
 ## In your inventory
 
 The blades hang on your back while you do not hold them. Other players can see them too. The blades only go in your main hand, not in your off hand.
+
+<Shots
+  images={[
+    ['on-back', 'The blades on your back'],
+    ['draw', 'The chains wind around your arms when you draw the blades'],
+  ]}
+/>

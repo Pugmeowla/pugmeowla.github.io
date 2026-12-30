@@ -3,11 +3,19 @@ sidebar_position: 1
 sidebar_label: Getting Started
 ---
 
+import Shots from '@site/src/components/Shots';
+
 # Blades of Chaos
 
 ![Blades of Chaos](/img/gow/blades_of_chaos.png)
 
 Blades of Chaos is an addon for [Infinity Stone Core](/isc/). It adds the two chained blades from God of War. One item gives you a blade in each hand, on chains around your arms. This wiki is for the version **beta 1**.
+
+<Shots
+  images={[
+    ['front', 'A blade in each hand, with the chains around your arms'],
+  ]}
+/>
 
 ## Requirements
 
@@ -50,6 +58,15 @@ These are the default keys.
 | Left click just after a parry | [Counter attack](combat.md#counter-attack) |
 | Hold right click, then left click | [Throw a blade](throwing.md) and pull the target to you |
 | Hold right click, then hold left click | [Throw a blade](throwing.md) and pull yourself to the target |
+
+<Shots
+  images={[
+    ['light-finisher', 'Light attacks'],
+    ['heavy-crush', 'Heavy attacks'],
+    ['pull-enemy', 'Pull an enemy to you'],
+    ['swing-chain', 'Swing through a canyon'],
+  ]}
+/>
 
 ## More about the blades
 
