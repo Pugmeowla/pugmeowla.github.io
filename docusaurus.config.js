@@ -43,6 +43,19 @@ const config = {
     ],
   ],
 
+  plugins: [
+    [
+      '@docusaurus/plugin-content-docs',
+      /** @type {import('@docusaurus/plugin-content-docs').Options} */
+      ({
+        id: 'blades-of-chaos',
+        path: 'blades-of-chaos',
+        routeBasePath: 'blades-of-chaos',
+        sidebarPath: './sidebars-blades-of-chaos.js',
+      }),
+    ],
+  ],
+
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
@@ -63,8 +76,16 @@ const config = {
             label: 'Infinity Stone Core',
           },
           {
+            type: 'docSidebar',
+            docsPluginId: 'blades-of-chaos',
+            sidebarId: 'bladesOfChaos',
+            position: 'left',
+            label: 'Blades of Chaos',
+          },
+          {
             type: 'docsVersionDropdown',
             position: 'right',
+            className: 'isc-versions',
             dropdownItemsAfter: [
               {
                 href: 'https://pugmeowla.github.io/pugmeowla_website/wiki/infinity/index.html',

@@ -109,3 +109,8 @@
 .navbar__logo img {
   border-radius: 50%;
 }
+
+/* The version list is only for Infinity Stone Core. */
+.plugin-id-blades-of-chaos .isc-versions {
+  display: none;
+}
