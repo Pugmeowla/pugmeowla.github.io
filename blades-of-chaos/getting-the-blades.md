@@ -3,6 +3,8 @@ sidebar_position: 2
 sidebar_label: Get the Blades
 ---
 
+import Shots from '@site/src/components/Shots';
+
 # Get the Blades
 
 ![Chaos Key](/img/gow/chaos_key.png)
@@ -24,6 +26,12 @@ There are three ways to find one:
 1. Walk to the trial spawner on the red Omega.
 2. Kill the Wither Skeletons and Blazes. There are **8**, and 4 more for each extra player.
 3. The spawner drops one **Chaos Key** for each player in the fight.
+
+<Shots
+  images={[
+    ['b2-arena', 'The arena of a Forge of Ares'],
+  ]}
+/>
 
 You can start the fight again after 10 minutes.
 

@@ -31,12 +31,28 @@ Walk into a wall. The blades go in and hold you. It works on all blocks with a s
 
 At the top, you climb over the edge. You kick an enemy that stands there out of your way.
 
+<Shots
+  images={[
+    ['b2-gclimb', 'Grapple into a climb'],
+    ['b2-leap', 'Leap up'],
+    ['b2-corner', 'Climb around a corner'],
+    ['b2-kick', 'Kick an enemy at the top'],
+  ]}
+/>
+
 ## Ceilings
 
 Climb up a wall to a ceiling, and you go on below it. Or look up, jump and hold jump to grab a ceiling. The movement keys go where you look.
 
 - **Jump:** you drop down.
 - **Forward + jump:** you swing from the ceiling on one chain. This needs Chain Swing.
+
+<Shots
+  images={[
+    ['b2-ceiling', 'Climb below a ceiling'],
+    ['b2-cswing', 'Swing from the ceiling'],
+  ]}
+/>
 
 ## More moves
 
@@ -47,3 +63,14 @@ Climb up a wall to a ceiling, and you go on below it. Or look up, jump and hold 
 - **Drop attack:** left click below a ceiling, or look straight down on a wall and left click. This needs Chaos Slam.
 - **Pull an enemy off a ledge:** aim at an enemy above you and tap left click.
 - **Zipline:** you can throw a [zipline](ziplines.md) from a wall or a ceiling.
+
+<Shots
+  images={[
+    ['b2-catch', 'Catch a wall while you fall'],
+    ['b2-wgrap', 'Grapple up to a wall'],
+    ['b2-edge', 'Hang from an edge'],
+    ['b2-ledge', 'Pull an enemy off a ledge'],
+    ['b2-drop', 'Hang below a ceiling'],
+    ['b2-drop2', 'Drop attack'],
+  ]}
+/>

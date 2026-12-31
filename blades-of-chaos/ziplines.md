@@ -40,6 +40,15 @@ Only a jump lets go. Sneak does nothing on the chain.
 
 You can also throw a zipline while you swing.
 
+<Shots
+  images={[
+    ['b2-tuck', 'Pull your legs up to go faster'],
+    ['b2-zipzip', 'From one zipline to the next'],
+    ['b2-cfight', 'Attack on a chain'],
+    ['b2-szip', 'Throw a zipline while you swing'],
+  ]}
+/>
+
 ## Enemies
 
 Aim at an enemy, and the chain holds it. It can not move for up to 4 seconds, and you slide into it. Bosses still move, and the chain follows them.
@@ -59,12 +68,23 @@ On a chain that goes up, one hand holds the chain. You can attack, aim and throw
   images={[
     ['zipline-uphill', 'Climb up a chain'],
     ['zipline-hot', 'A red hot chain'],
+    ['b2-up', 'Climb straight up'],
+    ['b2-hot', 'Slide down a red hot chain'],
+    ['b2-zslam', 'Zipline Slam'],
+    ['zipline-slam', 'Land with an explosion'],
   ]}
 />
 
 ## Leave a chain up
 
 Buy **Standing Zipline**. Then hold **Sneak** and **jump** off your zipline. The chain stays, and everyone can use it.
+
+<Shots
+  images={[
+    ['b2-stand', 'Slide down'],
+    ['b2-stand2', 'Jump off, and the chain stays'],
+  ]}
+/>
 
 One blade stays in the block at the end. Until it comes back, you have only one blade:
 

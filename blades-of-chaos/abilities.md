@@ -46,6 +46,12 @@ This changes how the blades hang on your back:
 - **On:** they cross, with a handle above each shoulder.
 - **Off:** one handle is at your shoulder, and the other one is at your hip.
 
+<Shots
+  images={[
+    ['b2-back', 'The handles above your shoulders'],
+  ]}
+/>
+
 ## Block Marks
 
 ![Block Marks](/img/gow/block_marks.png)

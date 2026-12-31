@@ -44,6 +44,13 @@ Nothing destroys the blades on the ground. Fire, lava and explosions do not dama
 
 The blades hang on your back while you do not hold them. Other players can see them too. The blades only go in your main hand, not in your off hand. [Shoulder Carry](abilities.md#shoulder-carry) changes how they hang.
 
+<Shots
+  images={[
+    ['b2-back', 'The blades on your back'],
+    ['b2-draw', 'Take them in your hands'],
+  ]}
+/>
+
 While the blades are bound, the chains always stay around your arms.
 
 Your experience bar and the experience orbs are red while the blades are in your inventory. Only you see this.

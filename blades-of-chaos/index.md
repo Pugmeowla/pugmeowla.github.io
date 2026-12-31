@@ -48,6 +48,15 @@ On a server, the addon must be on the server and on each player's game.
 - **[New powers](abilities.md)**: more health and strength, fire immunity and light.
 - **20% more damage** to bosses.
 
+<Shots
+  images={[
+    ['b2-immo', 'Furious Immolation'],
+    ['b2-wither', 'Pull the Wither out of the sky'],
+    ['b2-ghast', 'Hang from a Ghast'],
+    ['b2-cswing', 'Swing from a ceiling'],
+  ]}
+/>
+
 ## Start here
 
 1. [Get the blades](getting-the-blades.md).
@@ -79,6 +88,13 @@ These are the default keys. The skill tree unlocks most of these moves.
 | Hold right click | [Block](combat.md#block-and-parry) and aim |
 | Left click just after a parry | [Counter attack](combat.md#counter-attack) |
 
+<Shots
+  images={[
+    ['b2-hero', 'Both blades in your hands'],
+    ['b2-fight', 'Fight in the Nether'],
+  ]}
+/>
+
 ### Chains
 
 | Input | What it does |
@@ -91,6 +107,13 @@ These are the default keys. The skill tree unlocks most of these moves.
 | Sneak + jump on a zipline | Jump off and [leave the chain up](ziplines.md#leave-a-chain-up) |
 | V | [Blade Climb](climbing.md) on or off |
 
+<Shots
+  images={[
+    ['b2-swing3', 'Swing through a canyon'],
+    ['b2-tuck', 'Slide down a zipline'],
+  ]}
+/>
+
 ### Fire
 
 | Input | What it does |
@@ -99,6 +122,13 @@ These are the default keys. The skill tree unlocks most of these moves.
 | Aim + middle click | [Blazing Surge](flame.md#blazing-surge-and-blazing-explosion). Hold it for Blazing Explosion |
 | Sneak + middle click | [Lance of the Furies](flame.md#lance-of-the-furies). Hold it for a bigger one |
 | Left click + middle click | [Furious Immolation](flame.md#immolation), with a full bar |
+
+<Shots
+  images={[
+    ['b2-whip', 'Flame Whiplash'],
+    ['b2-blast', 'Blazing Explosion'],
+  ]}
+/>
 
 :::warning
 Always aim first and then sneak. If you sneak first and then right click, you [unbind the blades](ownership.md#unbind-the-blades).

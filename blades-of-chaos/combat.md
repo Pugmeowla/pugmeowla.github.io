@@ -13,6 +13,12 @@ You buy most of these moves in the [skill tree](skill-tree.md).
 
 **Bosses** take 20% more damage from all hits of the blades: Ender Dragon, Wither, Warden, Elder Guardian and bosses from other mods.
 
+<Shots
+  images={[
+    ['b2-fight2', 'The blades hit all enemies around you'],
+  ]}
+/>
+
 ## Light attacks
 
 Left click for a light attack. Each click is the next attack in a combo of six. You start with the first three. Buy **Full Combos** for the others. If you wait too long, the combo starts again.
@@ -32,6 +38,10 @@ The finisher also throws enemies into the air and burns them for 3 seconds.
   images={[
     ['chaos-light', 'The first cuts hit all enemies in front of you'],
     ['chaos-finisher', 'The whirl hits all around you'],
+    ['b2-light', 'One of the first cuts'],
+    ['b2-spin', 'The spin'],
+    ['b2-whirl', 'The whirl'],
+    ['b2-finisher', 'The finisher throws enemies into the air'],
   ]}
 />
 
@@ -47,6 +57,13 @@ Use a short right click for a heavy attack. The blades hit the ground 4 blocks i
 
 The crush also throws enemies into the air and leaves fire on the ground for 3 seconds. This fire never burns blocks. Each heavy attack melts snow and burns away cobwebs and vines within 4 blocks of the hit.
 
+<Shots
+  images={[
+    ['b2-chop', 'Chop'],
+    ['b2-crush', 'Crush, with fire on the ground'],
+  ]}
+/>
+
 ## Sprint attacks
 
 | Attack | How | Damage | What it does |
@@ -56,12 +73,30 @@ The crush also throws enemies into the air and leaves fire on the ground for 3 s
 
 Chaos Slam also works in a fall of 3 blocks or more. Each block of a longer fall adds 10% damage, up to 150% more. You take no fall damage from it.
 
+<Shots
+  images={[
+    ['b2-rush', 'Rushing Chaos'],
+    ['b2-slam', 'Chaos Slam'],
+    ['b2-fall', 'Chaos Slam from a high fall'],
+    ['b2-fall2', 'The slam hits the ground'],
+  ]}
+/>
+
 ## Launch attacks
 
 | Attack | How | Damage | What it does |
 |---|---|---|---|
 | Rising Chaos | Sneak + left click | 7.2 | Throws enemies into the air. Light attacks keep them there. Hold left click to fly up too |
 | Plume of Chaos | Short right click in place of the 6th light attack | 16 | You jump and come down with a wave of fire. A high launch, and fire on the ground for 2 seconds |
+
+<Shots
+  images={[
+    ['b2-rising', 'Rising Chaos'],
+    ['b2-juggle', 'Light attacks keep enemies in the air'],
+    ['b2-plume', 'Plume of Chaos'],
+    ['b2-plume2', 'The fire after the plume'],
+  ]}
+/>
 
 ## Air attacks
 
@@ -74,6 +109,15 @@ Chaos Slam also works in a fall of 3 blocks or more. Each block of a longer fall
 
 You can not use Icarus Lift while you wear an elytra or can fly.
 
+<Shots
+  images={[
+    ['b2-lift', 'Icarus Lift'],
+    ['b2-fury', 'Olympic Fury'],
+    ['b2-stomp2', 'Hermes Stomp'],
+    ['b2-cyclone', 'Cyclone of Chaos'],
+  ]}
+/>
+
 ## Dodge
 
 Double tap **A**, **D** or **S** for a quick step of about 3 blocks. It stops a block and most of your attacks. You can still get hurt during the step.
@@ -83,6 +127,15 @@ Double tap **A**, **D** or **S** for a quick step of about 3 blocks. It stops a 
 | Spinning Chaos | Dodge to a side, then left click | 2 × 6.4 | A spin that throws enemies within 5 blocks into the air |
 | Evasive Embers | Dodge back, then left click | 9.6 | A wide burst of burning sparks, 6.5 blocks far |
 | Chaotic Rampage | Hold left click after a light attack | 7 × 2.4, then 9.6 | Fast cuts at a short distance. The last hit throws the enemy into the air |
+
+<Shots
+  images={[
+    ['b2-spinning', 'Spinning Chaos'],
+    ['b2-embers', 'Evasive Embers'],
+    ['b2-rampage', 'Chaotic Rampage'],
+    ['b2-rampage2', 'The last hit of the rampage'],
+  ]}
+/>
 
 ## Block and parry
 
@@ -96,13 +149,32 @@ If you start the block at most **0.3 seconds** before a hit, you parry it. This 
 
 If the block parries nothing, a new block can not parry for about half a second after that. So do not click again and again.
 
+<Shots
+  images={[
+    ['b2-parry', 'A parry'],
+  ]}
+/>
+
 You can parry projectiles too. Arrows, tridents, fireballs and shulker bullets fly back to the shooter, 30% faster. This needs **Return Shot**. Snowballs, potions and other items that break when they hit do not come back.
+
+<Shots
+  images={[
+    ['b2-return', 'Parry an arrow'],
+    ['b2-return2', 'It hits the pillager who shot it'],
+  ]}
+/>
 
 You can not parry explosions, attacks from behind and damage that ignores shields.
 
 ## Counter attack
 
 Left click within **1 second** of a parry to hit back. The counter attack does 16 damage, throws the enemy far away and burns it for 3 seconds.
+
+<Shots
+  images={[
+    ['b2-counter', 'Counter attack'],
+  ]}
+/>
 
 ## Underwater
 
@@ -117,3 +189,10 @@ The blades have special attacks while you swim. You have them from the start. Ea
 | 2. Drill | Short right click | 4 × 4 |
 
 The blades do not burn enemies in water.
+
+<Shots
+  images={[
+    ['b2-swim', 'Light attack underwater'],
+    ['b2-drill', 'Heavy attack underwater'],
+  ]}
+/>
