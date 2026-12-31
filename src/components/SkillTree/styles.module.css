@@ -89,6 +89,15 @@
   margin: 0 0 0.35rem;
 }
 
+.details .needs {
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.85rem;
+}
+
+.description {
+  white-space: pre-line;
+}
+
 .details p:last-child {
   margin: 0;
 }

@@ -4,7 +4,7 @@ import os
 import sys
 import zipfile
 
-from PIL import Image
+from PIL import Image, ImageDraw
 
 MOD = sys.argv[1]
 GAME_JAR = sys.argv[2]
@@ -257,6 +257,134 @@ for stone in STONES:
         'nodeSize': size,
         'nodes': nodes,
     }
+
+
+def font_text(canvas, x, y, words, color):
+    font = vanilla('textures/font/ascii.png')
+    for char in words:
+        code = ord(char)
+        glyph = font.crop((code % 16 * 8, code // 16 * 8, code % 16 * 8 + 8, code // 16 * 8 + 8))
+        box = glyph.getbbox()
+        width = box[2] if box else 3
+        for shift, paint in ((1, tuple(c // 4 for c in color)), (0, color)):
+            canvas.paste(paint + (255,), (x + shift, y + shift), glyph.split()[3])
+        x += width + 1
+
+
+def weapon_level(state):
+    """The blade level that an ability needs, from its conditions."""
+    if isinstance(state, dict):
+        if state.get('type') == 'infinity:weapon_level':
+            return state['min']
+        return max((weapon_level(v) for v in state.values()), default=0)
+    if isinstance(state, list):
+        return max((weapon_level(v) for v in state), default=0)
+    return 0
+
+
+def blades_tree():
+    """The full skill tree of the Blades of Chaos, with the look that it has in the game."""
+    addon = os.path.join(MOD, 'run/palladium/addonpacks/GoW')
+    if not os.path.isdir(addon):
+        old = json.load(open(OUT_DATA)).get('blades')
+        return old
+    power = json.load(open(os.path.join(addon, 'data/gow/palladium/power/blades_of_chaos.json')))
+    tree = json.load(open(os.path.join(addon, 'assets/gow/palladium/power_trees/blades_of_chaos.json')))
+    lang.update(json.load(open(os.path.join(addon, 'assets/gow/lang/en_us.json'))))
+    out = os.path.join(OUT_IMG, 'blades')
+    os.makedirs(out, exist_ok=True)
+    grid = tree['grid_size']
+    size = tree['node_styles']['default']['size']
+    pos = {k: (n['pos'] if isinstance(n, dict) else n) for k, n in tree['nodes'].items()}
+    left, top = 14, 22
+    width = int(max(p[0] for p in pos.values()) * grid) + size + left * 2
+    height = int(max(p[1] for p in pos.values()) * grid) + size + top + 14
+    canvas = Image.new('RGBA', (width, height))
+    brick = vanilla('textures/block/polished_blackstone_bricks.png')
+    for x in range(0, width, brick.width):
+        for y in range(0, height, brick.height):
+            canvas.paste(brick, (x, y))
+    canvas = Image.blend(canvas, Image.new('RGBA', canvas.size, (0, 0, 0, 255)), 0.35)
+
+    def middle(point):
+        return left + point[0] * grid + size / 2, top + point[1] * grid + size / 2
+
+    lines = [[pos[c['from']], *c['via'], pos[c['to']]] for c in tree['connections']]
+    linked = {c['to'] for c in tree['connections']}
+    for key, ability in power['abilities'].items():
+        if key not in pos or key in linked:
+            continue
+        needs = json.dumps(ability.get('state', {}).get('unlocking', {}))
+        for other, place in pos.items():
+            if other != key and f'"ability": "{other}"' in needs and place[1] == pos[key][1]:
+                lines.append([place, pos[key]])
+    draw = ImageDraw.Draw(canvas)
+    for color, extra in (((12, 8, 8, 255), 1), ((232, 84, 24, 255), 0)):
+        for line in lines:
+            for a, b in zip(line, line[1:]):
+                (ax, ay), (bx, by) = middle(a), middle(b)
+                draw.rectangle((min(ax, bx) - extra, min(ay, by) - extra, max(ax, bx) + extra, max(ay, by) + extra), fill=color)
+    for region in tree['regions']:
+        font_text(canvas, int(left + region['pos'][0] * grid) - 2, int(top + region['pos'][1] * grid) + 1, text(region['label']), (255, 208, 128))
+    canvas.save(os.path.join(out, 'window.png'))
+    first_frame(mod('textures/gui/sprites/powers/soul_stone_frame_unlocked.png')).save(os.path.join(out, 'frame.png'))
+
+    nodes = []
+    for key, place in pos.items():
+        ability = power['abilities'][key]
+        props, state = ability['properties'], ability.get('state', {})
+        icon = blade_icon(props['icon'])
+        icon.save(os.path.join(out, f'{key}.png'))
+        cost = state.get('unlocking', {}).get('cost', {}).get('xp_level', 0)
+        nodes.append({
+            'id': key,
+            'x': left + place[0] * grid,
+            'y': top + place[1] * grid,
+            'title': text(props.get('title')),
+            'description': text(props.get('description')).replace(' Click to turn this off or on.', ''),
+            'icon': f'/img/tree/blades/{key}.png',
+            'smooth': icon.width > 32,
+            'cost': f'{cost} levels' if cost else 'Kill the Wither' if key == 'break_the_chains' else 'Free',
+            'level': weapon_level(state),
+            'toggle': 'enabling' in state,
+        })
+    nodes.sort(key=lambda n: (n['y'], n['x']))
+    return {
+        'name': text(power.get('name')),
+        'width': width,
+        'height': height,
+        'window': '/img/tree/blades/window.png',
+        'frame': '/img/tree/blades/frame.png',
+        'nodeSize': size,
+        'nodes': nodes,
+    }
+
+
+def blade_icon(icon):
+    name = icon.split(':', 1)[1]
+    if name in ('magma_block', 'blue_ice'):
+        side = first_frame(vanilla(f'textures/block/{ {"magma_block": "magma"}.get(name, name)}.png'))
+        return iso(side, side, side)
+    if name == 'tnt':
+        return iso(vanilla('textures/block/tnt_top.png'), vanilla('textures/block/tnt_side.png'), vanilla('textures/block/tnt_side.png'))
+    if name == 'heavy_core':
+        return heavy_core()
+    if name in ('ladder', 'torch', 'tripwire_hook'):
+        return vanilla(f'textures/block/{name}.png')
+    return icon_image(icon)
+
+
+def heavy_core():
+    core = vanilla('textures/block/heavy_core.png')
+    small = iso(core.crop((0, 0, 8, 8)), core.crop((0, 8, 8, 16)), core.crop((0, 8, 8, 16)), size=40)
+    out = Image.new('RGBA', (64, 64), (0, 0, 0, 0))
+    out.alpha_composite(small, (12, 12))
+    return out
+
+
+blades = blades_tree()
+if blades:
+    data['blades'] = blades
 
 os.makedirs(os.path.dirname(OUT_DATA), exist_ok=True)
 json.dump(data, open(OUT_DATA, 'w'), indent=2, ensure_ascii=False)

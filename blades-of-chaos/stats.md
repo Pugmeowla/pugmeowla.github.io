@@ -1,11 +1,9 @@
 ---
-sidebar_position: 7
-sidebar_label: Stats and Enchantments
+sidebar_position: 13
+sidebar_label: Stats and Commands
 ---
 
-import Shots from '@site/src/components/Shots';
-
-# Stats and Enchantments
+# Stats and Commands
 
 ## Item
 
@@ -13,7 +11,7 @@ import Shots from '@site/src/components/Shots';
 |---|---|
 | Item ID | `gow:blades_of_chaos` |
 | Creative tab | ISC Addons |
-| Attack damage | 8 |
+| Attack damage | 8 at level 1, 16 at [level 9](levels.md) |
 | Rarity | Epic |
 | Durability | Unbreakable |
 | Fire | Does not burn in fire or lava |
@@ -21,7 +19,9 @@ import Shots from '@site/src/components/Shots';
 
 ## Damage of each attack
 
-Each attack uses a part of your attack damage. Strength and other effects make all of them stronger.
+Each attack uses a part of your attack damage. Strength, [blade levels](levels.md) and other effects make all of them stronger. The last column is for level 1 with [Might of Ares](abilities.md#might-of-ares) off.
+
+**Sharp Blades** adds 20%. Bosses take 20% more. **Lifesteal** heals you for 15% of the damage.
 
 | Attack | Part of your damage | Damage |
 |---|---|---|
@@ -32,8 +32,22 @@ Each attack uses a part of your attack damage. Strength and other effects make a
 | Finisher | 3 × 60% | 14.4 in total |
 | Chop, Second chop | 110% | 8.8 |
 | Crush | 180% | 14.4 |
-| Pounce | 2 × 80% | 12.8 in total |
-| Slam | 180% | 14.4 |
+| Rushing Chaos | 4 × 50% | 16 in total |
+| Chaos Slam | 180% | 14.4 |
+| Rising Chaos | 90% | 7.2 |
+| Plume of Chaos | 200% | 16 |
+| Hermes Stomp | 150% | 12 |
+| Cyclone of Chaos | 5 × 35% | 14 in total |
+| Spinning Chaos | 2 × 80% | 12.8 in total |
+| Evasive Embers | 120% | 9.6 |
+| Chaotic Rampage | 7 × 30%, then 120% | 26.4 in total |
+| Scorched Sweep | 160% | 12.8 |
+| Scorched Earth | 200% | 16 |
+| Blazing Surge | 120% | 9.6 |
+| Blazing Explosion | 220% | 17.6 |
+| Lance of the Furies | 160% | 12.8 |
+| Lance of the Furies, hold | 300% | 24 |
+| Zipline Slam | 150% | 12 |
 | Counter attack | 200% | 16 |
 | Throw | 120% | 9.6 |
 | Hit after you fly to an enemy | 150% | 12 |
@@ -60,8 +74,13 @@ You can not use these enchantments:
 - **Curse of Vanishing**, because you keep the blades when you die.
 - **Unbreaking** and **Mending**, because the blades do not break.
 
-<Shots
-  images={[
-    ['enchanted', 'Enchanted blades'],
-  ]}
-/>
+## Commands
+
+These commands need operator rights. The player must have the blades in the inventory. Without a player name, the command is for you.
+
+| Command | What it does |
+|---|---|
+| `/GoW blades upgrades unlock [players]` | Unlocks the full skill tree, also the advancement Break the Chains |
+| `/GoW blades upgrades lock [players]` | Locks the full skill tree, and takes the advancement away |
+| `/GoW blades level <1 to 9> [players]` | Sets the level of the blades |
+| `/locate structure gow:forge_of_ares` | Finds the nearest [Forge of Ares](getting-the-blades.md) |

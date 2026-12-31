@@ -110,7 +110,12 @@
   border-radius: 50%;
 }
 
-/* The version list is only for Infinity Stone Core. */
-.plugin-id-blades-of-chaos .isc-versions {
+/* Each version list only shows on its own wiki. The home page shows the one of Infinity Stone Core. */
+.plugin-id-blades-of-chaos :is(.dropdown, .menu__list-item):has(.isc-versions),
+html:not(.plugin-id-blades-of-chaos) :is(.dropdown, .menu__list-item):has(.blades-versions) {
   display: none;
+}
+
+.navbar .dropdown > .navbar__link::after {
+  margin-left: 0.65em;
 }

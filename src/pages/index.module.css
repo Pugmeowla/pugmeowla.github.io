@@ -87,10 +87,16 @@
   white-space: nowrap;
 }
 
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  width: min(100%, 860px);
+}
+
 .card {
   display: flex;
   flex-direction: column;
-  width: min(100%, 520px);
   overflow: hidden;
   border-radius: var(--ifm-card-border-radius, 0.8rem);
   background: var(--ifm-card-background-color);
@@ -129,5 +135,9 @@
 
   .grid {
     grid-template-columns: repeat(3, 1fr);
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
   }
 }

@@ -52,6 +52,11 @@ const config = {
         path: 'blades-of-chaos',
         routeBasePath: 'blades-of-chaos',
         sidebarPath: './sidebars-blades-of-chaos.js',
+        lastVersion: 'current',
+        versions: {
+          current: {label: 'Blades of Chaos Beta 0.2'},
+          'beta-0.1': {label: 'Blades of Chaos Beta 0.1'},
+        },
       }),
     ],
   ],
@@ -81,6 +86,12 @@ const config = {
             sidebarId: 'bladesOfChaos',
             position: 'left',
             label: 'Blades of Chaos',
+          },
+          {
+            type: 'docsVersionDropdown',
+            docsPluginId: 'blades-of-chaos',
+            position: 'right',
+            className: 'blades-versions',
           },
           {
             type: 'docsVersionDropdown',

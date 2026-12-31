@@ -52,7 +52,12 @@ export default function SkillTree({stone}) {
         <img src={url(node.icon)} alt="" className={node.smooth ? styles.smooth : undefined} />
         <div>
           <h3>{node.title}</h3>
-          <p>{node.description}</p>
+          {node.cost && (
+            <p className={styles.needs}>
+              {[node.cost, node.level > 0 && `blade level ${node.level}`, node.toggle && 'toggle'].filter(Boolean).join(' · ')}
+            </p>
+          )}
+          <p className={styles.description}>{node.description}</p>
           {more && <Link to={more.to}>{more.label}</Link>}
         </div>
       </div>

@@ -1,5 +1,5 @@
 ---
-sidebar_position: 6
+sidebar_position: 12
 sidebar_label: Ownership
 ---
 
@@ -29,7 +29,7 @@ You keep the blades when you die, with all game rules. They stay in the same slo
 
 ## Unbind the blades
 
-Only a player in **creative mode** can unbind them:
+Kill the **Wither** while you hold the blades. This gives you the advancement **Break the Chains**, and from then on you can unbind them. In creative mode, you can always do it:
 
 1. Hold the blades in your main hand.
 2. Sneak and right click.
@@ -42,11 +42,8 @@ Nothing destroys the blades on the ground. Fire, lava and explosions do not dama
 
 ## In your inventory
 
-The blades hang on your back while you do not hold them. Other players can see them too. The blades only go in your main hand, not in your off hand.
+The blades hang on your back while you do not hold them. Other players can see them too. The blades only go in your main hand, not in your off hand. [Shoulder Carry](abilities.md#shoulder-carry) changes how they hang.
 
-<Shots
-  images={[
-    ['on-back', 'The blades on your back'],
-    ['draw', 'The chains wind around your arms when you draw the blades'],
-  ]}
-/>
+While the blades are bound, the chains always stay around your arms.
+
+Your experience bar and the experience orbs are red while the blades are in your inventory. Only you see this.
