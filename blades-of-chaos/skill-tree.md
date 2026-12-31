@@ -11,12 +11,9 @@ You start with a few basic moves. You buy the others with **experience levels** 
 
 <SkillTree stone="blades" />
 
-## How it works
+## General Info
 
-- Buy from left to right. Each ability needs the one before it.
 - Some abilities also need a [blade level](levels.md).
-- Drag the tree up or down in the game to see all of it.
-- You keep your upgrades when you die, and when you unbind the blades.
 - **Toggles** go on or off when you click them. Orange is on, dark red is off.
 
 All abilities together cost 708 levels.
