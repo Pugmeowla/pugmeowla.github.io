@@ -26,3 +26,7 @@ Do not hold the Power Stone in your bare hand. While you hold it without the gau
 - The stone burns you. Lines of purple energy spread on your skin, and you lose 1 heart of max health each second. When you have no max health left, you explode.
 
 Release the stone in time and you recover slowly.
+
+## Protect Blocks
+
+The Power Blast breaks blocks. To stop this, click **Protect Blocks** in the power menu. Click it again to turn it off. When you hold the stone without the gauntlet, the same button protects blocks from the explosion.

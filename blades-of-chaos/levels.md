@@ -53,3 +53,5 @@ You still buy the moves in the [skill tree](skill-tree.md).
 The blades get a new look at the levels 3, 5, 7 and 9.
 
 To use an older look, open the customization menu of Palladium and go to the tab **Blades of Chaos**. The newest look changes by itself when you raise the level.
+
+Other packs can add more looks. See [Add Your Own Look](custom-looks.md).

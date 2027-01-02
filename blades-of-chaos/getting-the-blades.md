@@ -43,7 +43,7 @@ Each vault works one time for each player. So your friends can get their blades 
 
 ## Creative mode
 
-Take the blades from the **ISC Addons** tab, or use this command:
+Take the blades from the **Pugmeowla's Addons** tab, or use this command:
 
 ```
 /give @s gow:blades_of_chaos

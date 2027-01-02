@@ -2,9 +2,9 @@ import React from 'react';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import styles from './styles.module.css';
 
-// images: [file name in static/img/gow/shots, caption]
-export default function Shots({images}) {
-  const base = useBaseUrl('/img/gow/shots/');
+// images: [file name in static/img/<dir>/shots, caption]
+export default function Shots({images, dir = 'gow'}) {
+  const base = useBaseUrl(`/img/${dir}/shots/`);
   return (
     <div className={styles.shots} style={{'--columns': Math.min(images.length, 2)}}>
       {images.map(([name, caption]) => (

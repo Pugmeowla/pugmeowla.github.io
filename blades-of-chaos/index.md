@@ -9,7 +9,7 @@ import Shots from '@site/src/components/Shots';
 
 ![Blades of Chaos](/img/gow/blades_icon.png)
 
-Blades of Chaos is an addon for [Infinity Stone Core](/isc/). It adds the two chained blades from God of War. One item gives you a blade in each hand, on chains around your arms. This wiki is for the version **beta 0.2**. For the old version, use the list at the top of the page.
+Blades of Chaos is an addon for Palladium that uses [Pugmeowla's Core](/core/). It adds the two chained blades from God of War. One item gives you a blade in each hand, on chains around your arms. This wiki is for the version **beta 0.2**. For the old version, use the list at the top of the page.
 
 <Shots
   images={[
@@ -22,12 +22,14 @@ Blades of Chaos is an addon for [Infinity Stone Core](/isc/). It adds the two ch
 | Needs | Version |
 |---|---|
 | Minecraft with NeoForge | 26.1.2 |
-| [Palladium](https://modrinth.com/mod/threetag-palladium) | 5.0.0 or newer |
-| [Infinity Stone Core](/isc/) | The newest version |
+| [Palladium](https://modrinth.com/mod/threetag-palladium) | 5.1.0 or newer |
+| [Pugmeowla's Core](/core/) | The newest version |
+
+You do not need [Infinity Stone Core](/isc/) any more, but the two work together.
 
 ## Installation
 
-1. Install Palladium and Infinity Stone Core.
+1. Install Palladium and Pugmeowla's Core.
 2. Start the game one time, then close it.
 3. Put the zip file of beta 0.2 in the folder `palladium/addonpacks` of your Minecraft folder. Do not unzip it. Remove the zip file of beta 0.1.
 4. Start the game again.
@@ -63,7 +65,7 @@ On a server, the addon must be on the server and on each player's game.
 2. Open the Palladium power screen and buy moves in the [skill tree](skill-tree.md).
 3. Find Chaos Flames to [raise the level](levels.md) of the blades.
 
-To try all of it in creative mode, take the blades from the **ISC Addons** tab. Then use `/GoW blades upgrades unlock` and `/GoW blades level 9`.
+To try all of it in creative mode, take the blades from the **Pugmeowla's Addons** tab. Then use `/GoW blades upgrades unlock` and `/GoW blades level 9`.
 
 ## Controls
 
@@ -157,3 +159,15 @@ Always aim first and then sneak. If you sneak first and then right click, you [u
 - [Powers](abilities.md): powers that you have at the start
 - [Ownership](ownership.md): why you can not lose the blades
 - [Stats and Commands](stats.md): all numbers in one place
+
+## Advancements
+
+| Advancement | What to do |
+|---|---|
+| **Forge of Ares** | Find the ruins where the Blades of Chaos were made |
+| **Trial of Ares** | Win the trial in the forge and take the Chaos Key |
+| **Bound by Chains** | Take the Blades of Chaos |
+| **Hanging by a Chain** | Swing through the air on your chains |
+| **Playing with Fire** | Obtain a Chaos Flame |
+| **Might of a God** | Upgrade the Blades of Chaos to level 9 (challenge) |
+| **Break the Chains** | Kill the Wither with the Blades of Chaos. After that, sneak and right click to take them off (challenge) |

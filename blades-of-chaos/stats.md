@@ -10,7 +10,7 @@ sidebar_label: Stats and Commands
 | Property | Value |
 |---|---|
 | Item ID | `gow:blades_of_chaos` |
-| Creative tab | ISC Addons |
+| Creative tab | Pugmeowla's Addons |
 | Attack damage | 8 at level 1, 16 at [level 9](levels.md) |
 | Rarity | Epic |
 | Durability | Unbreakable |

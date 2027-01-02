@@ -21,7 +21,7 @@
         "x": 180.0,
         "y": 59.0,
         "title": "Power Blast",
-        "description": "Hold the key to fire a purple energy beam from the gauntlet. Each Power Level makes its damage two times stronger, as with your punches. With all six stones and Power Level 11, the beam has all colours.",
+        "description": "Hold the key to fire a purple energy beam from the gauntlet. Each Power Level makes its damage two times stronger, as with your punches. It also breaks blocks, unless Protect Blocks is on. With all six stones and Power Level 11, the beam has all colours.",
         "icon": "/img/tree/power/power_blast.png",
         "smooth": false
       },
@@ -517,7 +517,7 @@
         "icon": "/img/tree/blades/plume_of_chaos.png",
         "smooth": false,
         "cost": "8 levels",
-        "level": 3,
+        "level": 0,
         "toggle": false
       },
       {
@@ -553,7 +553,7 @@
         "icon": "/img/tree/blades/hermes_stomp.png",
         "smooth": false,
         "cost": "12 levels",
-        "level": 3,
+        "level": 0,
         "toggle": false
       },
       {
@@ -565,7 +565,7 @@
         "icon": "/img/tree/blades/cyclone_of_chaos.png",
         "smooth": false,
         "cost": "18 levels",
-        "level": 5,
+        "level": 0,
         "toggle": false
       },
       {
@@ -649,7 +649,7 @@
         "icon": "/img/tree/blades/engulfing_spear.png",
         "smooth": false,
         "cost": "30 levels",
-        "level": 7,
+        "level": 0,
         "toggle": false
       },
       {
@@ -745,7 +745,7 @@
         "icon": "/img/tree/blades/scorched_sweep.png",
         "smooth": false,
         "cost": "12 levels",
-        "level": 3,
+        "level": 0,
         "toggle": false
       },
       {
@@ -757,7 +757,7 @@
         "icon": "/img/tree/blades/scorched_earth.png",
         "smooth": true,
         "cost": "12 levels",
-        "level": 3,
+        "level": 0,
         "toggle": false
       },
       {
@@ -769,7 +769,7 @@
         "icon": "/img/tree/blades/vaporize_frost.png",
         "smooth": true,
         "cost": "10 levels",
-        "level": 3,
+        "level": 0,
         "toggle": false
       },
       {
@@ -781,7 +781,7 @@
         "icon": "/img/tree/blades/blazing_surge.png",
         "smooth": false,
         "cost": "18 levels",
-        "level": 5,
+        "level": 0,
         "toggle": false
       },
       {
@@ -793,7 +793,7 @@
         "icon": "/img/tree/blades/blazing_explosion.png",
         "smooth": true,
         "cost": "25 levels",
-        "level": 7,
+        "level": 0,
         "toggle": false
       },
       {
@@ -805,7 +805,7 @@
         "icon": "/img/tree/blades/lance_of_the_furies.png",
         "smooth": false,
         "cost": "30 levels",
-        "level": 9,
+        "level": 0,
         "toggle": false
       },
       {
@@ -817,7 +817,7 @@
         "icon": "/img/tree/blades/immolation.png",
         "smooth": false,
         "cost": "25 levels",
-        "level": 9,
+        "level": 0,
         "toggle": false
       },
       {
@@ -829,7 +829,7 @@
         "icon": "/img/tree/blades/furious_immolation.png",
         "smooth": false,
         "cost": "30 levels",
-        "level": 9,
+        "level": 0,
         "toggle": false
       },
       {
@@ -853,7 +853,7 @@
         "icon": "/img/tree/blades/spinning_chaos.png",
         "smooth": false,
         "cost": "12 levels",
-        "level": 5,
+        "level": 0,
         "toggle": false
       },
       {
@@ -865,7 +865,7 @@
         "icon": "/img/tree/blades/evasive_embers.png",
         "smooth": false,
         "cost": "18 levels",
-        "level": 5,
+        "level": 0,
         "toggle": false
       },
       {
@@ -877,7 +877,7 @@
         "icon": "/img/tree/blades/chaotic_rampage.png",
         "smooth": false,
         "cost": "25 levels",
-        "level": 7,
+        "level": 0,
         "toggle": false
       },
       {

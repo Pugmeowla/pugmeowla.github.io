@@ -9,7 +9,8 @@ from PIL import Image, ImageDraw
 MOD = sys.argv[1]
 GAME_JAR = sys.argv[2]
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-RES = os.path.join(MOD, 'src/main/resources')
+RES = os.path.join(MOD, 'run/palladium/addonpacks/infinity')
+CORE = os.path.join(MOD, 'src/main/resources/assets/pugmeowla')
 ASSETS = os.path.join(RES, 'assets/infinity')
 OUT_IMG = os.path.join(SITE, 'static/img/tree')
 OUT_DATA = os.path.join(SITE, 'src/data/skillTrees.json')
@@ -174,9 +175,9 @@ SPECIAL = {
 
 def icon_image(icon):
     if isinstance(icon, dict):
-        if icon.get('type') == 'infinity:snap':
+        if icon.get('type') == 'pugmeowla:snap':
             return Image.open(os.path.join(SITE, 'static/img/infinity_gauntlet.png')).convert('RGBA')
-        if icon.get('type') == 'infinity:reality_saved_block':
+        if icon.get('type') == 'pugmeowla:reality_saved_block':
             return stone_render('reality_stone')
         raise ValueError(icon)
     if icon in SPECIAL:
@@ -222,7 +223,7 @@ for stone in STONES:
         ability = power['abilities'][key]
         props = ability.get('properties', {})
         raw = props.get('icon')
-        if isinstance(raw, dict) and raw.get('type') == 'infinity:reality_saved_block':
+        if isinstance(raw, dict) and raw.get('type') == 'pugmeowla:reality_saved_block':
             icon_file = f'{key}.gif'
             icon = changing_blocks(os.path.join(OUT_IMG, stone, icon_file))
         else:

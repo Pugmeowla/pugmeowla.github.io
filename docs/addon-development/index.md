@@ -5,7 +5,10 @@ sidebar_label: Overview
 
 # Addon Development
 
-Almost all of Infinity Stone Core uses [Palladium](https://modrinth.com/mod/threetag-palladium) data. Each stone is a Palladium power in JSON. Thus, you can change the stones or make your own powers with an addon pack.
+Infinity Stone Core is an addon for [Pugmeowla's Core](/core/). It is only [Palladium](https://modrinth.com/mod/threetag-palladium) data, such as JSON files, models and textures. All the Java code is in the core. Your addon can use the core too, and you do not have to write code.
+
+- To make your own hero or weapon, start with [Make an Addon](/core/make-an-addon). Your addon then needs the core, and not Infinity Stone Core.
+- To add a stone to the gauntlet, read [Add Your Own Stone](your-own-stone.md). That addon needs both.
 
 ## The stone powers
 
@@ -20,21 +23,20 @@ Each stone is a power in `data/infinity/palladium/power/`:
 | `infinity:soul_stone` | The Soul Stone |
 | `infinity:time_stone` | The Time Stone |
 | `infinity:mind_stone` | The Mind Stone |
+| `infinity:orb` | The lock of the Orb |
+| `infinity:eye_of_agamotto` | The Eye of Agamotto |
+| `infinity:cosmi_rod` | The Cosmi-Rod |
 
-## What the mod adds to Palladium
+## What comes from the core
 
-Infinity Stone Core adds:
-
-- [Abilities](abilities.md), for example throwable weapons, worn projectiles, body damage and regeneration, the Black Hole, Telekinesis and the Snap.
-- [Conditions, values and MoLang queries](conditions-and-values.md), for example to check the contents of the gauntlet and how the player wears it.
-
-The Palladium documentation in the game also shows all of them. Thanks Lucas :)
-
-## Performance
-
-The throwable weapon, worn projectile and body abilities do nothing for players and mobs that do not use them. They do not add data to these entities.
+- [Abilities](/core/abilities), for example the Black Hole, Telekinesis and the Snap
+- [Conditions, values and queries](/core/conditions-and-values), for example to check what is in the gauntlet
+- [Stones and gauntlets](/core/stones-and-gauntlets): the item types of the stones, the gauntlet and the containers
+- [Structures](/core/structures): how each building gets its one place in the world
 
 ## Gauntlet slots
+
+The gauntlet has six slots. Each slot can take each stone item that says so in its file.
 
 | Slot | Stone |
 |---|---|
