@@ -9,13 +9,11 @@ The item type `pugmeowla:chain_weapon` is one item that gives the player a blade
 
 All numbers, moves and sounds are in the JSON file of the item. You can leave out each part that you do not want.
 
-:::tip
 The file `addon/gow/item/blades_of_chaos.json` of Blades of Chaos uses nearly all of these settings. Open it as an example.
-:::
 
 ## The item
 
-```json title="addon/my_addon/item/frost_hooks.json"
+```json title="addon/my_addon/item/kais_blades.json"
 {
   "type": "pugmeowla:chain_weapon",
   "properties": {

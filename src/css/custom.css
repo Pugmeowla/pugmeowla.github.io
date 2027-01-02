@@ -112,6 +112,8 @@
 
 /* Each version list only shows on its own wiki. The home page shows the one of Infinity Stone Core. */
 .plugin-id-blades-of-chaos :is(.dropdown, .menu__list-item):has(.isc-versions),
+.plugin-id-core :is(.dropdown, .menu__list-item):has(.isc-versions),
+html:not(.plugin-id-core) :is(.navbar__item.core-version, .menu__list-item:has(.core-version)),
 html:not(.plugin-id-blades-of-chaos) :is(.dropdown, .menu__list-item):has(.blades-versions),
 .plugin-id-mjolnir :is(.dropdown, .menu__list-item):has(.isc-versions) {
   display: none;

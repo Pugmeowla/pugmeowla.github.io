@@ -5,7 +5,7 @@ sidebar_label: Make an Addon
 
 # Make an Addon
 
-An addon for the core is a normal [Palladium](https://modrinth.com/mod/threetag-palladium) addon pack. You do not write Java.
+An addon for the core is just a [Palladium](https://modrinth.com/mod/threetag-palladium) addon pack. You do not write Java.
 
 ## 1. Need the core
 
@@ -27,7 +27,7 @@ ordering="AFTER"
 side="BOTH"
 ```
 
-Your addon does not have to need Infinity Stone Core.
+Your addon does not have to need Infinity Stone Core, ISC is just an addon for Pugmeowla Core now.
 
 ## 2. Use an ability
 
@@ -51,15 +51,15 @@ Put an [ability](abilities.md) of the core in your power, like each other abilit
 }
 ```
 
-## 3. Make an item
+## 3. Make a Pugmeowla Core item
 
-Item files go in `addon/my_addon/item/`. The core adds these item types:
+Item files go in `addon/example_addon/item/`. The core adds these item types:
 
 | Type | What it is |
 |---|---|
 | [`pugmeowla:throwable_weapon`](throwable-weapons.md) | A weapon that you throw and call back |
 | [`pugmeowla:chain_weapon`](chain-weapons.md) | Two blades on chains |
-| [`infinity:stone`](stones-and-gauntlets.md#a-stone) | A stone with a power |
+| [`infinity:stone`](stones-and-gauntlets.md#a-stone) | An infinity stone with a power |
 | [`infinity:gauntlet`](stones-and-gauntlets.md#a-gauntlet) | A gauntlet for six stones |
 | [`pugmeowla:stone_container`](stones-and-gauntlets.md#a-container) | A container for one stone |
 
@@ -73,7 +73,3 @@ To show your item in the creative tab **Pugmeowla's Addons**, set `"tab": "pugme
 4. After a change in the `assets` folder, push **F3 + T**.
 
 Palladium also writes its own documentation with all abilities. It is in `palladium/documentation` of your game folder.
-
-## Old names
-
-Before, the core was a part of Infinity Stone Core. The old names, such as `infinity:throwable_weapon`, still work. Use `pugmeowla:` for new addons.

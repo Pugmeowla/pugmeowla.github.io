@@ -7,8 +7,6 @@ sidebar_label: Abilities
 
 All abilities on this page are Palladium ability types from [Pugmeowla's Core](index.md). Use them in a power like any other ability type. Palladium also generates this text in its documentation files, in `palladium/documentation`.
 
-The old names with `infinity:` still work.
-
 ## Power Stone
 
 ### <code style={{color: '#C32AD1'}}>pugmeowla:rocket_burst</code>

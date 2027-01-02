@@ -5,7 +5,7 @@ sidebar_label: Stones and Gauntlets
 
 # Stones and Gauntlets
 
-You can make your own stones, gauntlets and gauntlet skins with a few lines of JSON. You do not need code.
+You can make your own stones, gauntlets and gauntlet skins with a few lines of JSON. You do not need java code.
 
 The example pack has the name `my_addon`. To test it, put the folder in `palladium/addonpacks` in your game folder.
 

@@ -5,15 +5,7 @@ sidebar_label: Getting Started
 
 # Pugmeowla's Core
 
-Pugmeowla's Core is the mod with all the Java code. On its own, it does nothing. Other addons use it, and you can use it for your own addon.
-
-These addons need it:
-
-- [Infinity Stone Core](/isc/): the six Infinity Stones and the gauntlet
-- [Mjolnir](/mjolnir/): the hammer of Thor
-- [Blades of Chaos](/blades-of-chaos/): the two chained blades
-
-Each addon works without the other two.
+Pugmeowla's Core is the very cool core mod with all the Java code for my other addons. It does jack crap without any addons using it, which is very cool.
 
 ## Install it
 
@@ -26,21 +18,9 @@ Each addon works without the other two.
 2. Put each addon that you want in the same folder.
 3. On a server, do the same on the server and on each player's game.
 
-## It sleeps until an addon needs it
+## Basic Info
 
-The core has many parts, for example the chains, the thrown weapons and the Snap. When a world starts, the core looks at the items and the powers of your addons. It starts only the parts that they use. All other parts stay off.
-
-This is the time that the core needs for one player in each game tick. A game tick is 50 milliseconds, which is 50,000 microseconds.
-
-| Addons | Running event listeners | Time for each player |
-|---|---|---|
-| None | 7 | Too small to measure |
-| Mjolnir | 19 | 0.19 microseconds |
-| Infinity Stone Core | 32 | 0.19 microseconds |
-| Blades of Chaos | 71 | 1.3 microseconds |
-| All three | 103 | 2.3 microseconds |
-
-These numbers are from a test server, with players that use no ability. Your computer can give other numbers.
+The core has many parts, for example the chains, the thrown weapons and the Snap. When a world starts, the core looks at the items and the powers of your addons. It starts only the parts that they use. All other parts stay off. I hope I optimised it well enough so it doesnt go kapow.
 
 ## Make your own addon
 

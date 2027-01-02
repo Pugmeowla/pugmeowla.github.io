@@ -52,6 +52,9 @@ const config = {
         path: 'core',
         routeBasePath: 'core',
         sidebarPath: './sidebars-core.js',
+        versions: {
+          current: {label: "Pugmeowla's Core 26.1.2 Version 0.1"},
+        },
       }),
     ],
     [
@@ -120,6 +123,12 @@ const config = {
             sidebarId: 'mjolnir',
             position: 'left',
             label: 'Mjolnir',
+          },
+          {
+            type: 'docsVersion',
+            docsPluginId: 'core',
+            position: 'right',
+            className: 'core-version',
           },
           {
             type: 'docsVersionDropdown',

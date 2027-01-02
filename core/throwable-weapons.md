@@ -9,7 +9,7 @@ The item type `pugmeowla:throwable_weapon` is a weapon that the player throws an
 
 ## The item
 
-```json title="addon/my_addon/item/war_axe.json"
+```json title="addon/my_addon/item/example_definately_not_stormbreaker_axe.json"
 {
   "type": "pugmeowla:throwable_weapon",
   "properties": {
